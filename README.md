@@ -9,7 +9,7 @@ Im moving to another country. I aim to use this program to practice, but also ha
 2. Finetune the pipeline with a conversation summary dataset
 3. Add a speech recognition system. Turn audio to text for the summarizer
 4. Add a speaker recognition system
-5. Develop a UI and data pipeline to use the project with
+5. Develop a UI or API and data pipeline to use the project with
 
 # Resources Used
 1. Spanish Summarizer: [csebuetnlp/mT5_multilingual_XLSum](https://huggingface.co/csebuetnlp/mT5_multilingual_XLSum)
